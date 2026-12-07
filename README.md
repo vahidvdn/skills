@@ -25,6 +25,7 @@ Update later with `npx skills@latest update`.
 | 🎞️ [`to-gif`](#to-gif) | Turns a technical concept into an animated LinkedIn infographic (GIF, MP4 and a post caption) that walks one real-world example row by row. |
 | 🗺️ [`visualize-issue`](#visualize-issue) | Turns a GitHub or GitLab issue and its comments into a one-page visual brief: problem, solution, answers and open points. |
 | 🗓️ [`weekly-report`](#weekly-report) | Writes a short bullet list of last week's work from your Claude Code sessions and git commits. |
+| 🌿 [`main-checkout`](#main-checkout) | Brings an agent's work from a git worktree over to your main checkout, so you can review it there. |
 
 <br>
 
@@ -89,6 +90,33 @@ Example output:
 ```
 
 Needs Claude Code (the skill reads its session logs), Python 3 and git.
+
+<br>
+
+---
+
+<h2 id="main-checkout">🌿 <code>main-checkout</code></h2>
+
+> **Review a worktree's work in your main checkout, without losing anything on either side.**<br>
+> `npx skills@latest add vahidvdn/skills -s main-checkout` · [source](skills/main-checkout)
+
+Run `/main-checkout` (or say "bring the changes to the main checkout") in a session whose agent worked in a git worktree.
+
+It stashes whatever is in the main checkout (with a message saying why), hands over the worktree's branch when it has commits, and carries the uncommitted edits and new files across as a patch, so nothing unrelated gets reverted. Everything that was uncommitted stays uncommitted. It never commits, pushes or removes the worktree, and it reports any conflict instead of resolving it.
+
+Example report:
+
+```
+Stashed:   stash@{0} "main-checkout: before bringing over feature/rate-limit"
+           (src/config.ts, notes.md); get it back with git stash pop
+Branch:    feature/rate-limit is now checked out in the main checkout
+Commits:   a1b2c3d..e4f5a6b (3 commits)
+Status:     M src/limiter.ts
+           ?? src/limiter.test.ts
+Conflicts: none
+```
+
+Needs git 2.31+.
 
 <br>
 

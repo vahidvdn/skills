@@ -4,6 +4,7 @@ Notable changes per skill, newest first.
 
 ## Unreleased
 
+- `main-checkout`: first release. Brings a git worktree's work over to the main checkout for review.
 - `weekly-report`: first release. Writes last week's work as a short bullet list from Claude Code sessions and git commits.
 
 ## 2026-12-07
