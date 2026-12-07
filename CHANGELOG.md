@@ -4,6 +4,8 @@ Notable changes per skill, newest first.
 
 ## Unreleased
 
+- `weekly-report`: first release. Writes last week's work as a short bullet list from Claude Code sessions and git commits.
+
 ## 2026-12-07
 
 - `to-gif`: first release. Turns a technical concept into an animated LinkedIn infographic (GIF, MP4 and caption).

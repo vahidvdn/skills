@@ -24,6 +24,7 @@ Update later with `npx skills@latest update`.
 | --- | --- |
 | 🎞️ [`to-gif`](#to-gif) | Turns a technical concept into an animated LinkedIn infographic (GIF, MP4 and a post caption) that walks one real-world example row by row. |
 | 🗺️ [`visualize-issue`](#visualize-issue) | Turns a GitHub or GitLab issue and its comments into a one-page visual brief: problem, solution, answers and open points. |
+| 🗓️ [`weekly-report`](#weekly-report) | Writes a short bullet list of last week's work from your Claude Code sessions and git commits. |
 
 <br>
 
@@ -64,6 +65,30 @@ Example for a fictional issue ([example.html](skills/visualize-issue/example.htm
 <a href="assets/visualize-issue-example.png"><img src="assets/visualize-issue-example.png" alt="visualize-issue example: a one-page brief with Problem, Solution and Questions bands for a fictional shipping-speed issue" width="600"></a>
 
 Needs `gh` (GitHub) or `glab` (GitLab), logged in.
+
+<br>
+
+---
+
+<h2 id="weekly-report">🗓️ <code>weekly-report</code></h2>
+
+> **Last week's work as a short bullet list, ready for a standup or status mail.**<br>
+> `npx skills@latest add vahidvdn/skills -s weekly-report` · [source](skills/weekly-report)
+
+Run `/weekly-report` for the previous Monday to Sunday, or name a range or scope, e.g. `/weekly-report 2026-11-23 to 2026-12-06, work only`.
+
+It reads your Claude Code sessions (`~/.claude/projects/`) and your git commits in the repos those sessions touched, so analysis, research and reviews that closed no ticket still count. Nothing leaves your machine except what the agent itself sends to its model.
+
+Example output:
+
+```
+- Fixed new customers landing on the wrong dashboard after sign-up (#583)
+- Reported background job failures to Sentry as Issues (#450)
+- Exported the legacy orders database and prototyped its import
+- Reviewed feedback on the notification-service PR (#373)
+```
+
+Needs Claude Code (the skill reads its session logs), Python 3 and git.
 
 <br>
 
