@@ -28,6 +28,8 @@ Update later with `npx skills@latest update`.
 
 Ask for it in plain words, or run `/to-gif <concept>`, e.g. `/to-gif token bucket rate limiting`.
 
+![to-gif example: a circuit breaker opening as a payment provider fails](assets/to-gif-circuit-breaker.gif)
+
 It writes `~/linkedin-gifs/<topic>/` with the page, `<topic>.gif`, `<topic>.mp4` and a still of the final frame, and gives you the caption to paste.
 
 Needs:
