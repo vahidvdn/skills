@@ -43,6 +43,10 @@ Needs:
 
 Run `/visualize-issue <number>` in the issue's repo, optionally naming whose comments are the decisions, e.g. `/visualize-issue 212, the comments from Maya`.
 
-It reads the thread with `gh` or `glab`, writes `issue-<number>.html` (published as a claude.ai Artifact when that tool is available) and sums up the gaps it found in chat. [example.html](skills/visualize-issue/example.html) shows the result for a fictional issue.
+It reads the thread with `gh` or `glab`, writes `issue-<number>.html` (published as a claude.ai Artifact when that tool is available) and sums up the gaps it found in chat.
+
+Example for a fictional issue ([example.html](skills/visualize-issue/example.html)):
+
+<a href="assets/visualize-issue-example.png"><img src="assets/visualize-issue-example.png" alt="visualize-issue example: a one-page brief with Problem, Solution and Questions bands for a fictional shipping-speed issue" width="600"></a>
 
 Needs `gh` (GitHub) or `glab` (GitLab), logged in.
