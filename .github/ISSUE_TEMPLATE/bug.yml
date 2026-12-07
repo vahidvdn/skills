@@ -9,7 +9,7 @@ body:
     id: skill
     attributes:
       label: Skill
-      options: [to-gif, visualize-issue]
+      options: [to-gif, visualize-issue, weekly-report]
     validations:
       required: true
   - type: input
