@@ -64,3 +64,15 @@ Example for a fictional issue ([example.html](skills/visualize-issue/example.htm
 <a href="assets/visualize-issue-example.png"><img src="assets/visualize-issue-example.png" alt="visualize-issue example: a one-page brief with Problem, Solution and Questions bands for a fictional shipping-speed issue" width="600"></a>
 
 Needs `gh` (GitHub) or `glab` (GitLab), logged in.
+
+<br>
+
+---
+
+## Contributing
+
+Bugs and ideas are welcome as issues; see [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE)
