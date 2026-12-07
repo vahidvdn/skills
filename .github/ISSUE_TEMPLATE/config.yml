@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem with npx skills
+    url: https://skills.sh
+    about: Installer problems belong to the skills.sh CLI.

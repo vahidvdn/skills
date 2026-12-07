@@ -1,0 +1,23 @@
+name: Idea
+description: A new skill, or a change to an existing one.
+labels: [idea]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: An existing skill's name, or "new".
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What you were trying to do and where the skill fell short. Describe the problem, not a full rewrite.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: Optional. A few lines on how it could work.

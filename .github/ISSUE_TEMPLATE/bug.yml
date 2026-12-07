@@ -1,0 +1,39 @@
+name: Bug
+description: A skill did the wrong thing in a real session. One bug per issue.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Keep it short and put the repro first. See [CONTRIBUTING.md](https://github.com/vahidvdn/skills/blob/main/CONTRIBUTING.md).
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options: [to-gif, visualize-issue]
+    validations:
+      required: true
+  - type: input
+    id: harness
+    attributes:
+      label: Agent and model
+      description: e.g. Claude Code 2.3.1 with Opus, Cursor, Codex CLI.
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and tool versions
+      description: e.g. macOS 15, Node 22, ffmpeg 7.1.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: The smallest steps that show the bug, and what the skill did. Paste the relevant part of the session or error output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
