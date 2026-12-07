@@ -23,6 +23,7 @@ Update later with `npx skills@latest update`.
 | Skill | What it does |
 | --- | --- |
 | [`to-gif`](skills/to-gif) | Turns a technical concept into an animated LinkedIn infographic (GIF, MP4 and a post caption) that walks one real-world example row by row. |
+| [`visualize-issue`](skills/visualize-issue) | Turns a GitHub or GitLab issue and its comments into a one-page visual brief: problem, solution, answers and open points. |
 
 ### to-gif
 
@@ -37,3 +38,11 @@ Needs:
 - [ffmpeg](https://ffmpeg.org) (`brew install ffmpeg`)
 - Google Chrome or Chromium (or set `CHROME_PATH`)
 - Node.js 18+ (the first build installs `playwright-core` into the skill's `scripts/` folder)
+
+### visualize-issue
+
+Run `/visualize-issue <number>` in the issue's repo, optionally naming whose comments are the decisions, e.g. `/visualize-issue 212, the comments from Maya`.
+
+It reads the thread with `gh` or `glab`, writes `issue-<number>.html` (published as a claude.ai Artifact when that tool is available) and sums up the gaps it found in chat. [example.html](skills/visualize-issue/example.html) shows the result for a fictional issue.
+
+Needs `gh` (GitHub) or `glab` (GitLab), logged in.
