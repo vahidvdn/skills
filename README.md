@@ -23,6 +23,7 @@ Update later with `npx skills@latest update`.
 | Skill | What it does |
 | --- | --- |
 | 🎞️ [`to-gif`](#to-gif) | Turns a technical concept into an animated LinkedIn infographic (GIF, MP4 and a post caption) that walks one real-world example row by row. |
+| 🖼️ [`to-jpeg`](#to-jpeg) | Designs a cover, banner or post image in a brand's own colours, fonts and logo, and renders it to a sharp JPEG, with variants to compare. |
 | 🗺️ [`visualize-issue`](#visualize-issue) | Turns a GitHub or GitLab issue and its comments into a one-page visual brief: problem, solution, answers and open points. |
 | 🗓️ [`weekly-report`](#weekly-report) | Writes a short bullet list of last week's work from your Claude Code sessions and git commits. |
 | 🌿 [`main-checkout`](#main-checkout) | Brings an agent's work from a git worktree over to your main checkout, so you can review it there. |
@@ -47,6 +48,25 @@ Needs:
 - [ffmpeg](https://ffmpeg.org) (`brew install ffmpeg`)
 - Google Chrome or Chromium (or set `CHROME_PATH`)
 - Node.js 18+ (the first build installs `playwright-core` into the skill's `scripts/` folder)
+
+<br>
+
+---
+
+<h2 id="to-jpeg">🖼️ <code>to-jpeg</code></h2>
+
+> **Design a cover or banner image in a brand's own look.**<br>
+> `npx skills@latest add vahidvdn/skills -s to-jpeg` · [source](skills/to-jpeg)
+
+Ask for it in plain words, or run `/to-jpeg <what it's for>`, giving the brand's website and any photos, e.g. `/to-jpeg a job-ad cover for https://example.com/careers, use this photo in a pill shape`.
+
+It reads the website's colours, fonts, logo and wording, writes the design as an HTML page in `~/covers/<topic>/`, and renders it with headless Chrome to a JPEG at the platform's size (1920×1080 unless you name one). Ask for options and it adds variants beside the first, plus a sheet showing them side by side. Each change you ask for edits the page and renders it again; earlier versions stay.
+
+Needs:
+
+- [ffmpeg](https://ffmpeg.org) (`brew install ffmpeg`)
+- Google Chrome or Chromium (or set `CHROME_PATH`)
+- macOS 14+ only for cutting a person out of a photo (Apple's Vision framework, through `swift`)
 
 <br>
 
