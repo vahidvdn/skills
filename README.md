@@ -1,3 +1,5 @@
+<img src="assets/skills-cover.jpg" alt="vahidvdn/skills: agent skills for Claude Code and other coding agents">
+
 # Skills
 
 Agent skills for Claude Code and other coding agents.
@@ -61,6 +63,10 @@ Needs:
 Ask for it in plain words, or run `/to-jpeg <what it's for>`, giving the brand's website and any photos, e.g. `/to-jpeg a job-ad cover for https://example.com/careers, use this photo in a pill shape`.
 
 It reads the website's colours, fonts, logo and wording, writes the design as an HTML page in `~/covers/<topic>/`, and renders it with headless Chrome to a JPEG at the platform's size (1920×1080 unless you name one). Ask for options and it adds variants beside the first, plus a sheet showing them side by side. Each change you ask for edits the page and renders it again; earlier versions stay.
+
+The cover at the top of this README was made with it, from the repo's own README instead of a website:
+
+<img src="assets/skills-cover.jpg" alt="to-jpeg example: this repo's cover, a dark bento of the five skills next to the title Agent skills" width="600">
 
 Needs:
 
