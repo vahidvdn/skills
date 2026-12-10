@@ -26,6 +26,7 @@ Update later with `npx skills@latest update`.
 | --- | --- |
 | 🎞️ [`to-gif`](#to-gif) | Turns a technical concept into an animated LinkedIn infographic (GIF, MP4 and a post caption) that walks one real-world example row by row. |
 | 🖼️ [`to-jpeg`](#to-jpeg) | Designs a cover, banner or post image in a brand's own colours, fonts and logo, and renders it to a sharp JPEG, with variants to compare. |
+| 🔥 [`to-jpeg-trend`](#to-jpeg-trend) | Researches this year's design trends on the web, picks one that fits, and builds the image in it with the `to-jpeg` pipeline. |
 | 🗺️ [`visualize-issue`](#visualize-issue) | Turns a GitHub or GitLab issue and its comments into a one-page visual brief: problem, solution, answers and open points. |
 | 🗓️ [`weekly-report`](#weekly-report) | Writes a short bullet list of last week's work from your Claude Code sessions and git commits. |
 | 🌿 [`main-checkout`](#main-checkout) | Brings an agent's work from a git worktree over to your main checkout, so you can review it there. |
@@ -73,6 +74,24 @@ Needs:
 - [ffmpeg](https://ffmpeg.org) (`brew install ffmpeg`)
 - Google Chrome or Chromium (or set `CHROME_PATH`)
 - macOS 14+ only for cutting a person out of a photo (Apple's Vision framework, through `swift`)
+
+<br>
+
+---
+
+<h2 id="to-jpeg-trend">🔥 <code>to-jpeg-trend</code></h2>
+
+> **Design a cover or banner in this year's design trends.**<br>
+> `npx skills@latest add vahidvdn/skills -s to-jpeg to-jpeg-trend` · [source](skills/to-jpeg-trend)
+
+Ask for an image that looks current or "on trend", or run `/to-jpeg-trend <what it's for>`, e.g. `/to-jpeg-trend a launch banner for https://example.com, in a newer style than v1`.
+
+It searches the web for the current year's design trends, names 3–5 directions with their sources, picks the one that fits the brief (and that earlier versions haven't used), then builds and renders the image exactly as `to-jpeg` does. The report says which trend it used and links the articles behind it.
+
+Needs:
+
+- the `to-jpeg` skill installed beside it, with its requirements
+- a web search tool in your agent
 
 <br>
 
