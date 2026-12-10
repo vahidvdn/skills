@@ -1,6 +1,6 @@
 ---
 name: visualize-issue
-description: Review a GitHub or GitLab issue and its comments, then render the idea and its clarifications as one graphical HTML page that can be understood at a glance. Use when the user says "visualize issue" or wants an issue, its decisions or open points shown visually.
+description: Review a GitHub or GitLab issue and its comments, then render the idea and its clarifications as one graphical HTML page that can be understood at a glance. Use when the user says "visualize issue", "visualize #N", or asks for an issue, its discussion, or someone's comments on it explained as a diagram or HTML page instead of long text.
 ---
 
 # Visualize Issue
@@ -23,15 +23,16 @@ Turns an issue thread into a one-page visual brief: what is asked, why, the deci
 
    Inside the bands, pick visuals that fit the content rather than a fixed template:
    - why / problem today → explain the mechanism step by step (the rule that bites, then A → B → broken outcome, then its cost), more than one strip;
+   - bug issue → put a **Steps to reproduce** card in the Problem band. Write it as numbered steps a person can follow in the app: the starting state, each action, the step where it breaks (marked red), and what fixes it if anything does (e.g. reopening). Name the conditions the bug needs and the ones that hide it, e.g. "an existing order, not a new one", "a time span inside 08:00–18:00", so a tester who tries the wrong path doesn't conclude the bug isn't real;
    - rules with cases → a decision flow with one coloured card per branch;
    - counts or splits → horizontal bars with a legend;
    - Q&A → one card per answer: the original question, short verdict, the person's words quoted, one-line implication;
    - in/out of scope → two side-by-side cards; mark the unchanged path grey/dashed;
    - UI behaviour or a screen term (dropdown, dialog, a field's value) → a real screenshot (step 4), else a small HTML mock.
 
-   End with **open points and recommendations as paired rows** (number · open point · recommendation), most important first, one row per open point.
+   End with **open points and recommendations as paired rows** (number · open point · recommendation), most important first, one row per open point, never a separate recommendation list that doesn't line up.
 4. **Screenshots.** When a term or rule only makes sense on a screen (a field, a dropdown, a status), take real screenshots of the app and put each in the band it explains:
-   - Run the app's dev server, or reuse one the user already runs. Log in, navigate to the screen, and screenshot it with headless Chrome or Playwright. With no usable login or data, ask the user for a test login.
+   - Run the app's dev server, or reuse one the user already runs. Log in, navigate to the screen, and screenshot it with headless Chrome or Playwright. With no usable login or data, ask the user for a test login; never guess one.
    - Crop to the part that matters, mark it with a CSS outline/arrow overlay, and caption it in one line.
    - Embed each image as a `data:image/png;base64,…` URI, cropped to ≤1200 px wide, so the page stays one self-contained file.
    - Images already on the issue count too: download them through the tracker's CLI and embed them the same way.
@@ -45,7 +46,7 @@ Turns an issue thread into a one-page visual brief: what is asked, why, the deci
    - icons: an inline SVG `<symbol>` sprite (Lucide-style line icons, `stroke="currentColor"`) used via `<use href>`, on section headings, a large one per step in the "why" strip, on case cards, answer verdicts and "Recommendation" tags; tint by meaning (red broken, green/blue cases, grey unchanged);
    - animate only the key spots with CSS: a red pulse on broken steps and the top-risk row, a blinking dot on their labels, gently moving arrows in the flow; slow (≥1 s cycles, no hard flashing) and off under `prefers-reduced-motion`;
    - laptop-first: wide container (`max-width:1440px`), side padding `max(clamp(16px,3vw,40px), env(safe-area-inset-left/right,0px))`, still readable at phone width.
-6. **Publish.** With a claude.ai Artifact tool available, publish the file as an Artifact (`icon:"ticket"`, a one-sentence `description`); republish the same file path for later changes, which keeps the URL. Without one, wrap the file in a `<!doctype html><html><head><meta charset="utf-8">…</head><body>…</body></html>` skeleton and open it in the browser.
+6. **Publish.** With a claude.ai Artifact tool available, call it with `action:"quickstart"`, `intent:"other"`, `design_systems:false`, then publish the file as an Artifact (`icon:"ticket"`, a one-sentence `description`); republish the same file path for later changes, which keeps the URL. Without one, wrap the file in a `<!doctype html><html><head><meta charset="utf-8">…</head><body>…</body></html>` skeleton and open it in the browser.
 7. **Report.** Give the link or file path. An Artifact is private until shared from the page's Share menu.
 
 ## Writing rules
