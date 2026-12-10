@@ -9,7 +9,7 @@ body:
     id: skill
     attributes:
       label: Skill
-      options: [to-gif, to-jpeg, visualize-issue, weekly-report, main-checkout]
+      options: [to-gif, to-jpeg, to-jpeg-trend, visualize-issue, weekly-report, main-checkout]
     validations:
       required: true
   - type: input
