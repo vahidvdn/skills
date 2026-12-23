@@ -20,6 +20,14 @@ npx skills@latest add vahidvdn/skills -s to-gif -g
 
 Update later with `npx skills@latest update`.
 
+To install a fixed version that won't change until you choose to, pin a release tag. Read the skill's `SKILL.md` and scripts at that tag first:
+
+```sh
+npx skills@latest add vahidvdn/skills@v1.0.0 -s to-gif
+```
+
+Releases are listed in the [changelog](CHANGELOG.md) and on [GitHub](https://github.com/vahidvdn/skills/releases).
+
 ## Skills
 
 | Skill | What it does |

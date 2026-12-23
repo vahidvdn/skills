@@ -4,6 +4,8 @@ Notable changes per skill, newest first.
 
 ## Unreleased
 
+- README: shows how to pin a release tag when installing, e.g. `vahidvdn/skills@v1.0.0`.
+
 ## 1.0.0 (2026-12-23)
 
 - `to-jpeg-trend`: first release. Researches this year's design trends on the web and builds a cover or banner in one of them with the `to-jpeg` pipeline.
