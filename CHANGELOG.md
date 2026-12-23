@@ -4,6 +4,8 @@ Notable changes per skill, newest first.
 
 ## Unreleased
 
+## 1.0.0 (2026-12-23)
+
 - `to-jpeg-trend`: first release. Researches this year's design trends on the web and builds a cover or banner in one of them with the `to-jpeg` pipeline.
 - `visualize-issue`: adds a Steps to reproduce card for bug issues, more trigger phrases, and runs the Artifact quickstart before publishing.
 - `to-jpeg`: first release. Designs a cover, banner or post image in a brand's look and renders it to a JPEG, with variants.
